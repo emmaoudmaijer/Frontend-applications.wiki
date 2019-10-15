@@ -21,19 +21,19 @@ De eerste stijl van aanroep is inline-aanroep. Dit lijkt op het weergeven van ee
 {{if}} returns "zoooom" wanneer isFast true is, en "putt-putt-putt" wanneer isFast false is. Helpers worden aangeroepen als inline-expressies, geven een enkele waarde weer, net zoals eigenschappen een enkele waarde zijn.
 
 2.
-Nested invocation is another way to use a helper. Like inline helpers, nested helpers generate and return a single value. For example, this template only renders "zoooom" if both isFast and isFueled are true:
+Nested invocation is een andere optie om een helper te helpen. Net als inline helpers, geneste helpers geven een single value terug. Deze template rendert alleen "zoooom" als isFast en isFueled beide true zijn:
 
 ```js
 <div>
   {{if this.isFast (if this.isFueled "zoooom")}}
 </div>
 ```
-The nested helper is called first returning "zoooom" only if isFueled is true. Then the inline expression is called, rendering the nested helper's value ("zoooom") only if isFast is true.
+De geneste helper die wordt geroepen geeft eerst "zoooom" terug, alleen als isFueled true is. 
 
 3.
-The third form of helper usage is block invocation. Use block helpers to render only part of a template. Block invocation of a helper can be recognized by the # before the helper name, and the closing {{/ double curly brace at the end of the invocation.
+De derde vorm van helper gebruik is block invocation. Gebruik blokhulpmiddelen om slechts een deel van een template weer te geven. De aanroep van een helper blokkeren is te herkennen aan het # voor de naam van de helper en de afsluitende {{/ dubbele accolade aan het einde van de aanroep.
 
-For example, this template conditionally shows properties on person only if that it is present:
+Deze template toont voorwaardelijk alleen eigenschappen aan een persoon als deze aanwezig is:
 ```js
 {{#if this.person}}
   Welcome back, <b>{{this.person.firstName}} {{this.person.lastName}}</b>!
