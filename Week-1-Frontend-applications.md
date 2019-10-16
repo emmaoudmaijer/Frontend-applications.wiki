@@ -50,6 +50,9 @@ Deze template toont voorwaardelijk alleen eigenschappen aan een persoon als deze
 Na het installeren van Ember heb ik een quickstart gedaan waarmee ik alvast gelijk een opzet heb voor mijn project en verschillende routes aangemaakt.
 
 ## Dag 2: Concept bedenken
+
+Tijdens de tweede dag van het project ben ik bezig geweest met het bedenken van een concept en schetsen gaan maken. Ook heb ik en doelgroep gekozen om verder mee te werken.
+
 ### Doelgroep: 
 Fotografen en mensen in de filmwereld die geinteresseerd zijn in oude objecten in de film/fotografie wereld.
 ### Het concept:
@@ -59,6 +62,9 @@ Ik wil een website gaan maken waar de doelgroep informatie kan ophalen over oude
 * land van herkomst
 
 Ook lijkt het me interessant als de doelgroep bij elk object kan zien wat voor manieren zijn er toegepast tijdens het fotograferen zoals sepia en zwart-wit, de overige informatie bij het object te kunnen vinden en meer te weten komen over de technische onderdelen van de camera's voor vroeger en nu.
+
+In de middag heb ik een pitch gegeven aan de opdrachtgever Cindy Zalm en meer geleerd over Sparql en hoe je data kunt ophalen voor je eigen concept.
+
 ## Dag 3:
 ## Dag 4:
 ## Dag 5:
