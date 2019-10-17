@@ -1,3 +1,5 @@
+# Week 1 Frontend applications
+
 ## Dag 1: Installatie en opzet
 Op de eerste dag van het project ben ik begonnen met de opzet van mijn repo en mijn wiki en even gekeken hoe alles ook al weer zat met github en node.js. Na dat ik dit weer onder de knie had heb ik onderzoek gedaan naar Ember en dit proberen te installeren voor mijn project. 
 
@@ -72,4 +74,3 @@ Op de derde dag van het project in leiden ben ik verder gegaan met de tutorial v
 * De titel, jaartal (mits deze aanwezig is), overige informatie.
 
 ## Dag 4:
-## Dag 5:
