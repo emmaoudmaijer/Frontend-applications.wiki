@@ -66,5 +66,10 @@ Ook lijkt het me interessant als de doelgroep bij elk object kan zien wat voor m
 In de middag heb ik een pitch gegeven aan de opdrachtgever Cindy Zalm en meer geleerd over Sparql en hoe je data kunt ophalen voor je eigen concept.
 
 ## Dag 3:
+Op de derde dag van het project in leiden ben ik verder gegaan met de tutorial van Ember en heb ik een goede basis opgezet voor mijn applicatie voor foto en film liefhebbers. Ik ben vervolgens verder gegaan met een goed begin aan de site om deze uit te werken en alvast de home pagina vorm te geven. In de middag heb ik even gekeken naar welke data ik precies op wil halen met Sparql:
+* Afbeeldingen van tassen, foto's in bijvoorbeeld sepia zwart-wit, camera's etc.
+* De informatie over elk voorwerp in de film/foto wereld.
+* De titel, jaartal (mits deze aanwezig is), overige informatie.
+
 ## Dag 4:
 ## Dag 5:
