@@ -1,3 +1,10 @@
+# Ember framework
+
+Voor het project werk ik met het framwork [Ember](https://emberjs.com/)
+
+## Onderzoek naar Ember
+Ik heb onderzoek gedaan naar hoe de template basics werken bij Ember en wat de voor en nadelen zijn. Ook lees je wat ik zelf van Ember vind nu ik het aan het gebruiken ben.
+
 ### Template basics:
 
 Nieuwe Ember templates maak je met de command line. De CLI helpt om ervoor te zorgen dat de nieuwe bestanden op de juiste plaats in de mapstructuur van de app komen.
@@ -41,3 +48,22 @@ Deze template toont voorwaardelijk alleen eigenschappen aan een persoon als deze
 {{if}} checks for truthiness, which means all values except false, undefined, null, '', 0 or [] (i.e., any JavaScript falsy value or an empty array).
 ```
 
+## Voor en nadelen van Ember
+Voordelen van Ember:
+
+* Duidelijke quickstart tutorial.
+*
+*
+
+Nadelen van Ember:
+
+* Onoverzichtelijke normale tutorial met te veel stappen en informatie.
+*
+*
+*
+
+## Wat vind ik zelf van Ember
+
+Aan het begin van het project was ik sceptisch. Ember werd door de meeste studenten niet gekozen omdat het niet het beste framwork zou zijn. Ik wilde zelf op onderzoek uit gaan om te kijken wat mijn mening hierover was. Ik begon met het vergelijken van verschillende frameworks en het viel me op dat er niet heel veel positieve feedback was op het internet. Toch besloot ik om Ember te gaan proberen omdat ik ook nog geen ervaring had met andere frameworks en het me interessant leek om Ember uit te gaan testen.
+
+Ik begon met de quickstart tutorial van Ember die ik fijn vond om te doen en ik had al snel een project opgestart gekregen door de makkelijke korte tutorial. 
