@@ -1,4 +1,3 @@
-# Reflectie
 
 ## Hoe vond ik het project gaan?
 

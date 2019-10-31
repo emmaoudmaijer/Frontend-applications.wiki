@@ -1,6 +1,6 @@
 # Ember framework
 
-Voor het project werk ik met het framwork [Ember](https://emberjs.com/)
+Voor het project werk ik met het framework [Ember](https://emberjs.com/)
 
 ## Onderzoek naar Ember
 Ik heb onderzoek gedaan naar hoe de template basics werken bij Ember en wat de voor en nadelen zijn. Ook lees je wat ik zelf van Ember vind nu ik het aan het gebruiken ben.

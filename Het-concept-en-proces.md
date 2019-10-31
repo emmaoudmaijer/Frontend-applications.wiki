@@ -7,13 +7,22 @@ Ik begon met een aantal schetsen maken van verschillende ideeen die in me op kwa
 Ook heb ik en doelgroep gekozen om verder mee te werken.
 
 ### Doelgroep: 
-Fotografen en mensen in de filmwereld die geinteresseerd zijn in oude objecten in de film/fotografie wereld.
+Film en fotografie liefhebbers die het interessant vinden om objecten die te maken hebben met fotografie en film te bekijken uit de collectie van het NMWC (Nationaal Museum van wereldculturen).
+
 ### Het concept:
-Ik wil een website gaan maken waar de doelgroep informatie kan ophalen over oude objecten die te maken hebben met video en fotografie. Deze objecten moet je kunnen filteren op 
-* Categorie (dus film, foto's, camera's, verschillende stijlen van foto's etc.)
-* Jaartal (optioneel)
-* land van herkomst (optioneel)
-* omschrijving (optioneel)
+De website (Film en foto collectie) geeft een inkijk in de collectie van het NMWC en laat alle objecten gemakkelijk zijn die te maken hebben met film en fotografie.
+
+### Features
+* Ik wil een website gaan maken waar de doelgroep informatie kan ophalen over oude objecten die te maken hebben met video en fotografie. *
+* Deze objecten moet je kunnen filteren op:
+  * Categorie (dus film, foto's, camera's, verschillende stijlen van foto's etc.)
+  * Jaartal 
+  * land van herkomst 
+  * omschrijving 
+
+Ook lijkt het me interessant als de doelgroep bij elk object kan zien wat voor manieren zijn er toegepast tijdens het fotograferen zoals sepia en zwart-wit, de overige informatie bij het object te kunnen vinden en meer te weten komen over de technische onderdelen van de camera's voor vroeger en nu.
+
+Het idee is dat je op de site komt, en door de collectie kan scrollen van nieuwste voorwerpen tot oudste. je scrolt eigenlijk door de jaren heen. Je moet uiteindelijk  ook kunnen filteren op jaaral en categorie. Ook kan je de voorwerpen die je interessant vind opslaan door deze een like te geven. Als je klikt op lees meer bij een voorwerp tussen de collectie, wordt je gestuurd naar de detailpagina van het object waar je op geklikt hebt. Op de detailpagina staat meer informatie over het object waar je op geklikt hebt.
 
 Ook lijkt het me interessant als de doelgroep bij elk object kan zien wat voor manieren zijn er toegepast tijdens het fotograferen zoals sepia en zwart-wit, de overige informatie bij het object te kunnen vinden en meer te weten komen over de technische onderdelen van de camera's voor vroeger en nu.
 
@@ -28,12 +37,16 @@ Nadat ik mijn concept had bepaald, begon ik met nadenken over welke data ik nodi
 * Afbeeldingen ophalen bij elk object zodat ik deze kan laten zien op mijn pagina.
 * Optioneel: Jaartallen (Uit welk jaar komt elk object). Dit kan interessant zijn voor op de pagina. 
 
+Vervolgens moest ik gaan kijken hoe ik de data kon gaan ophalen.
+
 #### Hoe ga ik deze data ophalen?
 ![data uit sparql](images/sparql.png)
+Door middel van deze query heb ik data opgehaald uit SPARQL. Ik haal de titel, de link en de afbeelding en de description (mits deze aanwezig is) op.
 
 ### Uitwerking
 
-* ![Collectie film en foto's nmwc](images/collectiehomepage.png)
+ ![Collectie film en foto's nmwc](images/collectiehomepage.png)
+De homepagina waar je de objecten kunt bekijken.
 
-
-* ![Collectie film en foto's nmwc](images/collectiehome.png)
+ ![Collectie film en foto's nmwc](images/collectiehome.png)
+ Je kunt scrollen door de jaren heen om te zien welke objecten uit welk jaar komen.

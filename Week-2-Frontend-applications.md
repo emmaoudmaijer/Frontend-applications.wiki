@@ -1,4 +1,3 @@
-# Week 2 Frontend applications
 
 ## Dag 1: Css & project uitwerking
 
