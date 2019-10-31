@@ -3,7 +3,7 @@
 Tijdens het project bij frontend applications ben ik bezig geweest met het bedenken van een concept voor het nationaal museum van wereldculturen [NMWC](https://www.afrikamuseum.nl/nl/themas/onze-collectie-1?gclid=Cj0KCQjw6eTtBRDdARIsANZWjYaDdzuJw6gfUXT65gssgV_yT2V9FASpszgdB04drYlTOWh2ZV4CmXQaAhKsEALw_wcB). 
 
 Ik begon met een aantal schetsen maken van verschillende ideeen die in me op kwamen. 
-![schets concept](/images/schetsen.png)
+![schets concept](images/schetsen.png)
 
 Ook heb ik en doelgroep gekozen om verder mee te werken.
 
@@ -30,3 +30,8 @@ Nadat ik mijn concept had bepaald, begon ik met nadenken over welke data ik nodi
 * Optioneel: Jaartallen (Uit welk jaar komt elk object). Dit kan interessant zijn voor op de pagina. 
 
 #### Hoe ga ik deze data ophalen?
+
+### Uitwerking
+
+![Collectie film en foto's nmwc](images/collectiehomepage.png)
+![Collectie film en foto's nmwc](images/collectiehome.png)

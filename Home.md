@@ -1,6 +1,6 @@
 ## Welkom op mijn Frontend-applications wiki!
 
-![Collectie film en foto's nmwc](images/collectie.jpg)
+![Collectie film en foto's nmwc](images/collectiehomepage.png)
 
 ### Inleiding:
 
