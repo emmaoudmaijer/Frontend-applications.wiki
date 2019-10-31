@@ -52,7 +52,7 @@ Deze template toont voorwaardelijk alleen eigenschappen aan een persoon als deze
 Voordelen van Ember:
 
 * Duidelijke quickstart tutorial.
-*
+* 
 *
 
 Nadelen van Ember:
