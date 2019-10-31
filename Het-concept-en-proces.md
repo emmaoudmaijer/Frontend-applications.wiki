@@ -24,7 +24,7 @@ Ook lijkt het me interessant als de doelgroep bij elk object kan zien wat voor m
 
 Het idee is dat je op de site komt, en door de collectie kan scrollen van nieuwste voorwerpen tot oudste. je scrolt eigenlijk door de jaren heen. Je moet uiteindelijk  ook kunnen filteren op jaaral en categorie. Ook kan je de voorwerpen die je interessant vind opslaan door deze een like te geven. Als je klikt op lees meer bij een voorwerp tussen de collectie, wordt je gestuurd naar de detailpagina van het object waar je op geklikt hebt. Op de detailpagina staat meer informatie over het object waar je op geklikt hebt.
 
-Ook lijkt het me interessant als de doelgroep bij elk object kan zien wat voor manieren zijn er toegepast tijdens het fotograferen zoals sepia en zwart-wit, de overige informatie bij het object te kunnen vinden en meer te weten komen over de technische onderdelen van de camera's voor vroeger en nu.
+Het leek me interessant als de doelgroep bij elk object kan zien wat voor manieren zijn er toegepast tijdens het fotograferen zoals sepia en zwart-wit, de overige informatie bij het object te kunnen vinden en meer te weten komen over de technische onderdelen van de camera's voor vroeger en nu.
 
 Het idee is dat je op de site komt, en door de collectie kan scrollen van nieuwste voorwerpen tot oudste. je scrolt eigenlijk door de jaren heen. Je moet uiteindelijk  ook kunnen filteren op jaaral en categorie. Ook kan je de voorwerpen die je interessant vind opslaan door deze een like te geven. Als je klikt op lees meer bij een voorwerp tussen de collectie, wordt je gestuurd naar de detailpagina van het object waar je op geklikt hebt. Deze detailpagina staat op de website van het nationaal museum van wereldculturen.
 
@@ -50,3 +50,7 @@ De homepagina waar je de objecten kunt bekijken.
 
  ![Collectie film en foto's nmwc](images/collectiehome.png)
  Je kunt scrollen door de jaren heen om te zien welke objecten uit welk jaar komen.
+
+ Om meer te weten over wat ik per dag heb gedaan zie: 
+ * [Week 1](https://github.com/emmaoudmaijer/Frontend-applications/wiki/Week-1-Frontend-applications)
+ * [Week 2](https://github.com/emmaoudmaijer/Frontend-applications/wiki/Week-2-Frontend-applications)

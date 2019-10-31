@@ -1,4 +1,3 @@
-# Week 1 Frontend applications
 
 ## Dag 1: Kickoff Tropenmuseum
 Op de eerste maandag van het project mochten we langs bij het tropenmuseum om uitleg te krijgen over het nieuwe project wat voor 6 weken in Leiden gaat plaatsvinden.
@@ -36,3 +35,4 @@ Op de derde dag van het project in leiden ben ik verder gegaan met de tutorial v
 
 ## Herfstvakantie 
 
+[Week 2](https://github.com/emmaoudmaijer/Frontend-applications/wiki/Week-2-Frontend-applications)
